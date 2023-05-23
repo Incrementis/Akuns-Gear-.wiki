@@ -112,6 +112,108 @@ Elf
 
 
 # Deutsch 🇩🇪 
+## Magie zu Staub, Machtsucher und Mitgefühl
+
+Alle drei Gegenstände sind nur für die Klasse „_Magiertöter_“ bestimmt.
+Zusammen bilden sie ein Set.
+Das Einzige, was das Set vereint ist, ihre Geschichte, sodass es keine Benachteiligung gibt, wenn eines der Gegenstände nicht mit den anderen ausgerüstet wird.
+Alle Gegenstände sind nicht identifiziert und erhalten im Spiel die allgemeine Vanilla-Beschreibung, wenn sie nicht identifiziert werden.
+Alle Gegenstände sind ausrüstbar, nachdem der Benutzer Level 4 erreicht hat.
+Alle Bildformate sind PNG.
+
+## Description Icons
+### Armor "*Mitgefühl*":
+
+Diese verzauberte Plattenrüstung trägt den Namen „_Mitgefühl_“. Es ist Teil einer Magiertöter-Ausrüstung. Seinen Namen verdankt es seiner Fähigkeit, verschiedene Arten von magischem Schaden zu absorbieren. Obwohl die glänzend goldenen Ästhetik der Rüstung keine Zauber mit sich bringt, pulsiert im Gegensatz das hell leuchtend grüne Juwel, in der Mitte der Plattenrüstung, mit Magie. Sie wurde in Calimshan von einem unbekannten Schmied hergestellt. Außerdem scheint die Person, die „_Mitgefühl_“ erschaffen hat, ein Meister(in) des arkanen Schmiedens zu sein. Bei näherer Betrachtung wirkt die Magie dieser Plattenrüstung irgendwie unvollständig. Der Kunde, der „_Mitgefühl_“ bei dem unbekannten Schmied in Auftrag gab, ist selbst als Akun Zaran bekannt, ein Halbling-Magiertöter.
+
+![Power Crave 3](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/Icons/II_Layers_of_Compassion.png)
+
+**Rüstungsfähigkeiten:**
+
+- 25% Widerstand gegen Feuer, Kälte, Elektrizität, Gift, Säure und magischen Schaden
+
+**Voraussetzungen:**
+
+- Der Charakter benötigt Level 4, um „_Mitgefühl_“ auszurüsten.
+- Kann nur von Magiertöter ausgerüstet werden
+
+### Katana "*Magie zu Staub*":
+
+Dieses verzauberte Katana heißt „_Magie zu Staub_“. Sein Name kommt von seiner Fähigkeit, alle Schutzzauber, die ein Zaubernder auf sich selbst gewirkt hat, mit einem erfolgreichen Treffer zu bannen. Es ist eigentlich Teil einer Magiertöter-Ausrüstung. Bei näherer Betrachtung wird deutlich, dass es sich bei diesem Schwert mit juwelenbesetztem Griff nicht um ein klassisches Kara-Tur-Katana handelt. Es wurde in Calimshan von einem unbekannten Schmied hergestellt. Dieser Schmied erfüllte den Edelstein mit der Magie, die der ungewöhnlichen Waffe ihre magischen Eigenschaften verleiht. Es ist klar, dass die Designidee hinter diesem Katana darin besteht, ein nahezu perfektes Kampfschwert mit der atemberaubenden Ästhetik der Calimshan-Schmiede zu kombinieren. Eine weitere Untersuchung zeigt, dass die Magie in diesem Gegenstand irgendwie unvollständig zu sein scheint. Der Kunde, der dieses ungewöhnliche Schwert bei dem unbekannten Schmied in Auftrag gab, ist selbst als Akun Zaran bekannt, ein Halbling-Magiertöter.
+
+![Weave to Dust image](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/Icons/II_Weave_to_Dust.png)
+
+**Waffenfähigkeiten:**
+
+- 20% Chance, nach einem erfolgreichen Treffer „Magie bannen“ auf das Ziel zu wirken.
+
+**Voraussetzungen:**
+
+- Der Charakter benötigt Level 4, um „_Magie zu Staub_“ auszurüsten.
+- Kann nur von Magiertöter ausgerüstet werden
+
+### Katana "*Machtsucher*":
+
+Dieses verzauberte Katana heißt „_Machtsucher_“. Es ist Teil einer Magiertöter-Ausrüstung. Seinen Namen verdankt es seiner Fähigkeit, die eigene Kraft mit jedem erfolgreichen Treffer zu steigern. Die Magie der Klinge erhöht sich maximal auf +3 und nimmt mit der Zeit und mit jedem Angriff ab. Dabei wird die Stärke des Schwertes durch seine Form sichtbar. Auf den ersten Blick wirkt „_Machtsucher_“ in einem sehr schlechten Zustand, doch bei näherer Betrachtung wird klar, dass es sich bei dieser Kriegswaffe mit drei Juwelen am Griff nicht um ein klassisches Kara-Tur-Katana handelt und dass die Magie tatsächlich von den Juwelen herrührt. Es wurde in Calimshan von einem unbekannten Schmied hergestellt. Weitere Untersuchungen zeigen, dass die Magie in diesem Gegenstand irgendwie unvollständig wirkt. Der Kunde, der „Machtsucher“ bei dem unbekannten Schmied in Auftrag gab, ist selbst als Akun Zaran bekannt, ein Halbling-Magiertöter.
+
+![Power Crave 0](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/Icons/II_Power_Crave.png)
+![Power Crave 1](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/Icons/II_Power_Crave%2B1.png)
+![Power Crave 2](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/Icons/II_Power_Crave%2B2.png)
+![Power Crave 3](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/Icons/II_Power_Crave%2B3.png)
+
+**Waffenfähigkeiten:**
+
+- Als Haupthandwaffe empfohlen
+- Erhöht die Trefferchance der Nebenhand, als ob sie mit der Haupthand ausgerüstet wäre, sobald die Waffe magisch aufgeladen ist
+- Erhöht seine magische Stufe mit jedem Treffer um +1, bis zu einem Maximum von +3
+- +1 gibt dem Träger eine Runde lang eine Trefferchance, die Waffe auf +2 zu erhöhen
+- +1 gibt dem Träger zwei Runden lang zwei Trefferchancen, die Waffe auf +3 zu erhöhen
+- +3 ermöglicht dem Träger zwei Runden lang drei Angriffe durchzuführen, danach verwandelt sich das Schwert in seinen nichtmagischen Zustand zurück
+
+**Die Änderungen pro Machtstufe sind auf dem ausgerüsteten Charakter sichtbar:**
+
+- +1 verändert die Klinge in eine bläuliche Farbe
+- +2 erzeugt eine rote Klinge und leuchtet in der Hand des Ausrüsters
+- +3 verwandelt die Klinge in der Hand des Ausrüsters in eine Flamme
+
+**Voraussetzungen:**
+
+- Der Charakter benötigt Level 4, um „_Mitgefühl_“ auszurüsten.
+- Kann nur von Magiertöter ausgerüstet werden
+
+## Fundort
+Die Gegenstände können beim Händler im Durlags Turm-Gebiet(außerhalb) gekauft werden. Der Händler verkauft die Artikel direkt aus seinem Lagerbestand (keine Dialogmöglichkeiten). Der reguläre Preis beträgt mehrere Tausend Gold pro Ausrüstungsgegenstand.
+
+## Inventarpuppen
+Mensch
+
+![Human male image](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/PaperdollImages/Male/Human.png)
+![Human female image](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/PaperdollImages/Female/Human.png)
+
+Halbling
+
+![Halfling male image](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/PaperdollImages/Male/Halfling.png)
+![Halfling female image](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/PaperdollImages/Female/Halfling.png)
+
+Halbork
+
+![Half-Orc male image](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/PaperdollImages/Male/Half%20Orc.png)
+![Half-Orc female image](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/PaperdollImages/Female/Half-Orc.png)
+
+Gnom
+
+![Gnome male image](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/PaperdollImages/Male/Gnome.png)
+![Gnome female image](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/PaperdollImages/Female/Gnome.png)
+
+Zwerg
+
+![Gnome male image](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/PaperdollImages/Male/Dwarf.png)
+![Gnome female image](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/PaperdollImages/Female/Dwarf.png)
+
+Elf
+
+![Gnome male image](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/PaperdollImages/Male/Elf.png)
+![Gnome female image](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/PaperdollImages/Female/Elf.png)
 
 
 
