@@ -71,10 +71,6 @@ state
 - Character needs level 4 to equip „_Power Crave_“
 - Can only be equipped by Wizard Slayer
 
-Click on the flag to read the English description: 
-
-[🇬🇧](https://github.com/Incrementis/Akuns-Gear-/wiki/Home/_edit#english-)
-
 ## Location
 The items can be bought from the merchant in the Durlags Tower area. The trader sells the items directly from his stock (no dialogue options). Regular price is thousands of gold per item.
 
@@ -109,7 +105,9 @@ Elf
 ![Gnome male image](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/PaperdollImages/Male/Elf.png)
 ![Gnome female image](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/PaperdollImages/Female/Elf.png)
 
+Click on the flag to read the English description: 
 
+[🇬🇧](https://github.com/Incrementis/Akuns-Gear-/wiki/Home/_edit#english-)
 
 # Deutsch 🇩🇪 
 ## Magie zu Staub, Machtsucher und Mitgefühl
