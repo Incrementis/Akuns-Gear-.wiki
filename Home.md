@@ -75,6 +75,35 @@ Click on the flag to read the English description:
 
 [🇬🇧](https://github.com/Incrementis/Akuns-Gear-/wiki/Home/_edit#english-)
 
+## Location
+The items can be bought from the merchant in the Durlags Tower area. The trader sells the items directly from his stock (no dialogue options). Regular price is thousands of gold per item.
+
+## Paperdolls
+Human
+
+![Human male image](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/PaperdollImages/Male/Human.png)
+
+Halfling
+
+![Halfling male image](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/PaperdollImages/Male/Halfling.png)
+
+Half-Orc
+
+![Half-Orc male image](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/PaperdollImages/Male/Half%20Orc.png)
+
+Gnome
+
+![Gnome male image](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/PaperdollImages/Male/Gnome.png)
+
+Dwarf
+
+![Gnome male image](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/PaperdollImages/Male/Dwarf.png)
+
+Elf
+
+![Gnome male image](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/PaperdollImages/Male/Elf.png)
+
+
 
 # Deutsch 🇩🇪 
 
