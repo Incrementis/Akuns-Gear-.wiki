@@ -1,5 +1,3 @@
-# Welcome to the Akuns-Gear- wiki!
-
 WORK IN PROGRESS!!
 
 # Akuns-Gear-
