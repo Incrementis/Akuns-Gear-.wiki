@@ -11,7 +11,7 @@ However, the sets only have the same background story, so there is no loss of po
 All items are unidentified which will get the generic vanilla in-game description if unidentified.
 All items are equippable after the user reaches level 4.
 
-## Description Icons
+## Description
 ### Armor "*Layers of Compassion*":
 
 This enchanted plate armor is called "*Layers of Compassion*". It's actually part of a set of Wizard Slayer gear. Its name comes from its ability to absorb various types of magical damage. Its golden appearance is purely a design choice, but not so much the glowing green jewel in the center of the plate armor. It was forged in Calimshan by an unknown blacksmith. Also, whoever created "*Layers of Compassion*" appears to be a master of arcane forging. Upon closer inspection, the magic in this plate armor seems somehow incomplete. The customer who commissioned this armor from the unknown smith, is himself known as Akun Zaran, a halfling Wizard Slayer.
@@ -116,7 +116,7 @@ Das Einzige, was das Set vereint ist, ihre Geschichte, sodass es keine Benachtei
 Alle Gegenstände sind nicht identifiziert und erhalten im Spiel die allgemeine Vanilla-Beschreibung, wenn sie nicht identifiziert werden.
 Alle Gegenstände sind ausrüstbar, nachdem der Benutzer Level 4 erreicht hat.
 
-## Description Icons
+## Beschreibung
 ### Rüstung "*Mitgefühl*":
 
 Diese verzauberte Plattenrüstung trägt den Namen „_Mitgefühl_“. Sie ist Teil einer Magiertöter-Ausrüstung. Ihren Namen verdankt sie ihrer Fähigkeit, verschiedene Arten von magischem Schaden zu absorbieren. Obwohl die glänzend goldenen Ästhetik der Rüstung keine Zauber mit sich bringt, pulsiert im Gegensatz das hell leuchtend grüne Juwel, in der Mitte der Plattenrüstung, mit Magie. Sie wurde in Calimshan von einem unbekannten Schmied hergestellt. Außerdem scheint die Person, die „_Mitgefühl_“ erschaffen hat, ein Meister(in) des arkanen Schmiedens zu sein. Bei näherer Betrachtung wirkt die Magie dieser Plattenrüstung irgendwie unvollständig. Der Kunde, der „_Mitgefühl_“ bei dem unbekannten Schmied in Auftrag gab, ist selbst als Akun Zaran bekannt, ein Halbling-Magiertöter.
