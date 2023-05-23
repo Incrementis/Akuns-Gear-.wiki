@@ -115,7 +115,6 @@ Zusammen bilden sie ein Set.
 Das Einzige, was das Set vereint ist, ihre Geschichte, sodass es keine Benachteiligung gibt, wenn eines der Gegenstände nicht mit den anderen ausgerüstet wird.
 Alle Gegenstände sind nicht identifiziert und erhalten im Spiel die allgemeine Vanilla-Beschreibung, wenn sie nicht identifiziert werden.
 Alle Gegenstände sind ausrüstbar, nachdem der Benutzer Level 4 erreicht hat.
-Alle Bildformate sind PNG.
 
 ## Description Icons
 ### Armor "*Mitgefühl*":
