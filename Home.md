@@ -57,21 +57,4 @@ The changes per power level are visible on the equipped character.
 - +2 turns the blade red and glows in the outfitter's hand
 - +3 turns the blade in the outfitter's hand into flames
 
-# More Information
-For more detailed information, please visit this projects wiki.
-
-![Halfling GIF](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/AnimatedImages/AkunsGear.gif)
-
-# Special Thanks
-Thanks to ["The Gibberling 3"](https://www.gibberlings3.net/forums/) forum users who helped me with hints and information:
-* CamDawg
-* Graion Dilach
-* jmerry
-* subtledoctor
-* kjeron
-
-# Copyright
-The "*AkunsGear*" Project is not developed, supported, or endorsed by BioWare™, Interplay/BlackIsle, Beamdog, or Wizards of the Coast.
-
-"*AkunsGear*" is licensed under a [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/).
 
