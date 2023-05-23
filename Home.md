@@ -117,7 +117,7 @@ Alle Gegenstände sind nicht identifiziert und erhalten im Spiel die allgemeine 
 Alle Gegenstände sind ausrüstbar, nachdem der Benutzer Level 4 erreicht hat.
 
 ## Description Icons
-### Armor "*Mitgefühl*":
+### Rüstung "*Mitgefühl*":
 
 Diese verzauberte Plattenrüstung trägt den Namen „_Mitgefühl_“. Es ist Teil einer Magiertöter-Ausrüstung. Seinen Namen verdankt es seiner Fähigkeit, verschiedene Arten von magischem Schaden zu absorbieren. Obwohl die glänzend goldenen Ästhetik der Rüstung keine Zauber mit sich bringt, pulsiert im Gegensatz das hell leuchtend grüne Juwel, in der Mitte der Plattenrüstung, mit Magie. Sie wurde in Calimshan von einem unbekannten Schmied hergestellt. Außerdem scheint die Person, die „_Mitgefühl_“ erschaffen hat, ein Meister(in) des arkanen Schmiedens zu sein. Bei näherer Betrachtung wirkt die Magie dieser Plattenrüstung irgendwie unvollständig. Der Kunde, der „_Mitgefühl_“ bei dem unbekannten Schmied in Auftrag gab, ist selbst als Akun Zaran bekannt, ein Halbling-Magiertöter.
 
