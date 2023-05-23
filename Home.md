@@ -82,26 +82,32 @@ The items can be bought from the merchant in the Durlags Tower area. The trader 
 Human
 
 ![Human male image](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/PaperdollImages/Male/Human.png)
+![Human female image](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/PaperdollImages/Female/Human.png)
 
 Halfling
 
 ![Halfling male image](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/PaperdollImages/Male/Halfling.png)
+![Halfling female image](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/PaperdollImages/Female/Halfling.png)
 
 Half-Orc
 
 ![Half-Orc male image](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/PaperdollImages/Male/Half%20Orc.png)
+![Half-Orc female image](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/PaperdollImages/Female/Half-Orc.png)
 
 Gnome
 
 ![Gnome male image](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/PaperdollImages/Male/Gnome.png)
+![Gnome female image](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/PaperdollImages/Female/Gnome.png)
 
 Dwarf
 
 ![Gnome male image](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/PaperdollImages/Male/Dwarf.png)
+![Gnome female image](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/PaperdollImages/Female/Dwarf.png)
 
 Elf
 
 ![Gnome male image](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/PaperdollImages/Male/Elf.png)
+![Gnome female image](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/PaperdollImages/Female/Elf.png)
 
 
 
