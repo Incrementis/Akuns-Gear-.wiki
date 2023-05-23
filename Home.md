@@ -1,6 +1,9 @@
 WORK IN PROGRESS!!
 
-# Akuns-Gear-
+Klicke auf die Flagge, um die duetsche Beschreibung zu lesen [🇩🇪](https://github.com/Incrementis/Akuns-Gear-/wiki/Home/_edit#deutsch-)
+
+# English 🇬🇧 
+## Akuns-Gear-
 This is an item mod that contains 2 enchanted katanas and 1 armor for a Wizard Slayer.
 All items are only equippable for the Wizard Slayer fighter subclass at level 4.
 
@@ -9,34 +12,34 @@ directly from his stock (no dialogue options). Regular price is thousands of gol
 
 This mod is fanfiction.
 
-# Supported Games
+## Supported Games
 * BG:EE (Baldur's Gate:Enhanced Edition)
 
-# Languages
+## Languages
 * English
 * Deutsch
 
-# Installation
+## Installation
 1. Download the latest version, which you can find [here](https://github.com/Incrementis/Akuns-Gear-/releases)
 2. Unzip the file e.g. "*Akuns-Gear--1.0.0.zip*"
 3. Navigate into the unzipped folder until you see the "*akgear*" folder.
 4. Copy the folder "*akgear*" and the file "*Setup-akgear.exe*" and paste them into your Baldur's Gate Enhanced Edition game folder.
 5. Start "*Setup-akgear.exe*" and select the installation language.
 
-# Content
-## Armor "*Layers of Compassion*":
+## Content
+### Armor "*Layers of Compassion*":
 
 ![Power Crave 3](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/Icons/II_Layers_of_Compassion.png)
 
   - 25% resistance to fire, cold, electricity, poison, acid and magical damage
 
-## Katana "*Weave to Dust*":
+### Katana "*Weave to Dust*":
 
 ![Weave to Dust image](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/Icons/II_Weave_to_Dust.png)
 
   - 20% chance to cast „*Dispel Magic*“ on its target after a successful hit
 
-## Katana "*Power Crave*":
+### Katana "*Power Crave*":
 
 ![Power Crave 0](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/Icons/II_Power_Crave.png)
 ![Power Crave 1](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/Icons/II_Power_Crave%2B1.png)
@@ -56,5 +59,13 @@ The changes per power level are visible on the equipped character.
 - +1 changes the blade to a bluish color
 - +2 turns the blade red and glows in the outfitter's hand
 - +3 turns the blade in the outfitter's hand into flames
+
+Click on the flag to read the English description: 
+
+[🇬🇧](https://github.com/Incrementis/Akuns-Gear-/wiki/Home/_edit#english-)
+
+
+# Deutsch 🇩🇪 
+
 
 
