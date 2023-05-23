@@ -1,5 +1,3 @@
-WORK IN PROGRESS!!
-
 Klicke auf die Flagge, um die deutsche Beschreibung zu lesen: 
 
 [🇩🇪](https://github.com/Incrementis/Akuns-Gear-/wiki/Home/_edit#deutsch-)
