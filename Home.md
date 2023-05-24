@@ -7,7 +7,7 @@ Klicke auf die Flagge, um die deutsche Beschreibung zu lesen:
 
 All three items are made for the Wizard Slayer class only.
 Together they form a set.
-However, the sets only have the same background story, so there is no loss of power of the items if they are not equipped on the same character.
+However, the set items only have the same background story, so there is no loss of power of the items if they are not equipped on the same character.
 All items are unidentified which will get the generic vanilla in-game description if unidentified.
 All items are equippable after the user reaches level 4.
 
