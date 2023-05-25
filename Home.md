@@ -173,7 +173,7 @@ Dieses verzauberte Katana heißt „_Machtsucher_“. Es ist Teil einer Magiert�
 
 **Voraussetzungen:**
 
-- Der Charakter benötigt Level 4, um „_Mitgefühl_“ auszurüsten.
+- Der Charakter benötigt Level 4, um „_Machtsucher_“ auszurüsten.
 - Kann nur von Magiertöter ausgerüstet werden
 
 ## Fundort
