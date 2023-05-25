@@ -1,5 +1,5 @@
 # Special Thanks
-Thanks to ["The Gibberling 3"](https://www.gibberlings3.net/forums/) forum users who helped me with hints and information:
+Thanks to ["The Gibberlings 3"](https://www.gibberlings3.net/forums/) forum users who helped me with hints and information:
 * CamDawg
 * Graion Dilach
 * jmerry
