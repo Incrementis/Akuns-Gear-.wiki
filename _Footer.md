@@ -8,6 +8,8 @@ Thanks to ["The Gibberlings 3"](https://www.gibberlings3.net/forums/) forum user
 * AL|EN
 * Jastey
 * argent77
+* Bubb
+* suy
 
 # Copyright
 The "*AkunsGear*" Project is not developed, supported, or endorsed by BioWare™, Interplay/BlackIsle, Beamdog, or Wizards of the Coast.
