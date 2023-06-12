@@ -1,2 +1,11 @@
 # Dependency Graph
 ![Missing dependency graph](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/System/Dependencies.png)
+
+# Self-defined File Extensions
+"Self-defined file extensions" means files that are not WeiDU-specific extensions.
+## tpp
+This file extension is used for files needed in the patch. This mod uses this extension.
+## tpa
+This file extension is always used for lib files and for files calling lib functions/actions/macros. This mod uses this extension.
+## tph
+Generally used as header files(e.g. like in C++). This file type is not used in this mod.
