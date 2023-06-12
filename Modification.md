@@ -14,7 +14,7 @@ All items are equippable after the user reaches level 4.
 ## Description
 ### Armor "*Layers of Compassion*":
 
-This enchanted plate armor is called "*Layers of Compassion*". It's actually part of a set of Wizard Slayer gear. Its name comes from its ability to absorb various types of magical damage. Its golden appearance is purely a design choice, but not so much the glowing green jewel in the center of the plate armor. It was forged in Calimshan by an unknown blacksmith. Also, whoever created "*Layers of Compassion*" appears to be a master of arcane forging. Upon closer inspection, the magic in this plate armor seems somehow incomplete. The customer who commissioned this armor from the unknown smith, is himself known as Akun Zaran, a halfling Wizard Slayer.
+The enchanted plate armor known as "Layers of Compassion" is actually part of a set of Wizard Slayer gear. Its name comes from its ability to absorb various types of magical damage. The golden appearance of the armor is purely a design choice, but the glowing green jewel in the center of the armor is not. This jewel is the source of the armor's magic, and it was forged in Calimshan by an unknown blacksmith. Whoever created "_Layers of Compassion_" appears to be a master of arcane forging, as the armor is incredibly well-made. However, upon closer inspection, the magic in the armor seems somehow incomplete. The customer who commissioned "_Layers of Compassion_" from the unknown smith was Akun Zaran, a halfling Wizard Slayer.
 
 ![Power Crave 3](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/Icons/II_Layers_of_Compassion.png)
 
@@ -27,7 +27,7 @@ This enchanted plate armor is called "*Layers of Compassion*". It's actually par
 
 ### Katana "*Weave to Dust*":
 
-This enchanted katana is called "_Weave to Dust_". Its name comes from its ability to dispel any wards a caster has cast on themselves with one successful hit. It's actually part of a set of Wizard Slayer gear. On closer inspection, it becomes clear that this sword with its jeweled hilt is not a classic Kara-Tur katana. It was forged in Calimshan by an unknown blacksmith. This blacksmith infused the gem with the magic that gives the unusual weapon its magical properties. It is clear that the design idea behind this katana is to combine a near-perfect battle sword with the stunning aesthetic of the Calimshan Forge. Further inspection reveals that the magic in this item seems to be somehow incomplete. The customer who commissioned this unusual sword from the unknown smith, is himself known as Akun Zaran, a halfling Wizard Slayer.
+This enchanted katana is called "_Weave to Dust_". The weapon’s name comes from its ability to dispel any wards a caster has cast on themselves with one successful hit. It is actually part of a set of Wizard Slayer gear. Upon closer inspection, it is clear that this jeweled hilt sword is not a classic kara-tur katana. It was forged in Calimshan by an unknown blacksmith. This smith has masterfully imbued the gem with the magic that gives the unusual weapon its unusual properties. It is clear that the design idea behind this katana is to combine a near-perfect battle sword with the stunning aesthetic of the Calimshan Forge. Further inspection reveals that the magic in this item seems to be somehow incomplete. The customer who commissioned this unusual sword from the unknown smith, is himself known as Akun Zaran, a halfling Wizard Slayer.
 
 ![Weave to Dust image](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/Icons/II_Weave_to_Dust.png)
 
@@ -40,7 +40,7 @@ This enchanted katana is called "_Weave to Dust_". Its name comes from its abili
 
 ### Katana "*Power Crave*":
 
-This enchanted katana is called "_Power Crave_". It's actually part of a set of Wizard Slayer gear. Its name comes from its ability to increase its power with each successful hit. The power increase will rise to max +3, decreases over time or as power is consumed. In doing so, the sword changes its shape, which represents its strength. At first glance it looks like this sword is in poor condition, but upon closer inspection it becomes clear that this weapon with three jewels on the hilt is not a classic Kara-Tur katana and that the magic actually comes from the jewels. It was forged in Calimshan by an unknown blacksmith. Further investigation reveals that the magic within this item appears to be somehow incomplete. The customer who commissioned "_Power Crave_" from the unknown smith, is himself known as Akun Zaran, a halfling Wizard Slayer.
+The enchanted katana known as "_Power Crave_" is actually part of a set of Wizard Slayer gear.  Its name comes from its ability to increase in power with each successful hit, up to a maximum of +3. The power increase decreases over time or as power is consumed. As the power of the sword increases, its shape changes to reflect its strength. At first glance, the sword appears to be in poor condition. However, upon closer inspection, it becomes clear that this weapon is not a classic Kara-Tur katana. The magic of the sword comes from the three jewels on the hilt, which were forged in Calimshan by an unknown blacksmith. Further investigation reveals that the magic within the sword is somehow incomplete. The customer who commissioned "_Power Crave_" from the unknown smith, is himself known as Akun Zaran, a halfling Wizard Slayer.
 
 ![Power Crave 0](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/Icons/II_Power_Crave.png)
 ![Power Crave 1](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/Icons/II_Power_Crave%2B1.png)
@@ -49,7 +49,6 @@ This enchanted katana is called "_Power Crave_". It's actually part of a set of 
 
 **Combat abilities:**
 
-  - Recommended as a main hand weapon
   - Increases the off-hands chance to hit as if it were equipped with the main hand while the weapon
 is charged
   - Increases its magic level by +1 with each hit, up to a maximum of +3
@@ -66,6 +65,7 @@ state
 
 **Restrictions:**
 
+- Recommended as a main hand weapon
 - Character needs level 4 to equip „_Power Crave_“
 - Can only be equipped by Wizard Slayer
 
