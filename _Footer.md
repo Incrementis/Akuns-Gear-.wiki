@@ -6,6 +6,7 @@ Thanks to ["The Gibberlings 3"](https://www.gibberlings3.net/forums/) forum user
 * subtledoctor
 * kjeron
 * AL|EN
+* Endarire
 * Jastey
 * argent77
 * Bubb
