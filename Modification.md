@@ -1,6 +1,6 @@
 Klicke auf die Flagge, um die deutsche Beschreibung zu lesen: 
 
-[🇩🇪](https://github.com/Incrementis/Akuns-Gear-/wiki#deutsch-)
+[🇩🇪](https://github.com/Incrementis/Akuns-Gear-/wiki/Modification#deutsch-)
 
 # English 🇬🇧 
 ## Weave to Dust, Power Crave and Layers of Compassion
@@ -105,7 +105,7 @@ Elf
 
 Click on the flag to read the English description: 
 
-[🇬🇧](https://github.com/Incrementis/Akuns-Gear-/wiki#english-)
+[🇬🇧](https://github.com/Incrementis/Akuns-Gear-/wiki/Modification#english-)
 
 # Deutsch 🇩🇪 
 ## Magie zu Staub, Machtsucher und Mitgefühl
