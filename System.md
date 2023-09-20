@@ -14,3 +14,5 @@ Generally used as header files(e.g. like in C++). This file type is not used in 
 This folder contains files that contain "_Load Patch Function_" type function calls.
 ## Laf (~Lpa~)
 This folder contains files that contain "_Load Action Function_" type function calls.
+## Lib
+This folder contains external WeiDU libraries.
