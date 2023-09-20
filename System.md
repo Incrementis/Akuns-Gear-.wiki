@@ -10,8 +10,6 @@ This file extension is always used for lib files and for files calling lib or We
 ## tph
 Generally used as header files(e.g. like in C++). This file type is not used in this mod.
 # Self-defined Folders
-## Itm
-This folder contains ite
 ## Lpf
 This folder contains files that contain "_Load Patch Function_" type function calls.
 ## Laf (~Lpa~)
