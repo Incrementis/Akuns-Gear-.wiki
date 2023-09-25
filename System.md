@@ -2,7 +2,7 @@
 ![Missing dependency graph](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/System/Dependencies.png)
 
 # Self-defined File Extensions
-"Self-defined file extensions" means files that are not WeiDU-specific extensions.
+"_Self-defined file extensions_" means files that are not WeiDU-specific extensions.
 ## tpp
 This file extension is used for files needed in the patch. This mod uses this extension.
 ## tpa
