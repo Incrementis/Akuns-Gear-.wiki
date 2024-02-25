@@ -10,7 +10,6 @@ This file extension is used for files calling WeiDU internal functions/actions/m
 ## tph
 Generally used as header files(e.g. like in C++). This file type is used in this mod for libraries.
 # Self-defined Folders
-# Self-defined Folders
 ## Lpf
 This folder contains files that contain "_Load Patch Function_" type function calls.
 ## Laf (~Lpa~)
