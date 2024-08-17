@@ -16,7 +16,7 @@ All items are equippable after the user reaches level 4.
 
 The enchanted plate armor known as "Layers of Compassion" is actually part of a set of Wizard Slayer gear. Its name comes from its ability to absorb various types of magical damage. The golden appearance of the armor is purely a design choice, but the glowing green jewel in the center of the armor is not. This jewel is the source of the armor's magic, and it was forged in Calimshan by an unknown blacksmith. Whoever created "_Layers of Compassion_" appears to be a master of arcane forging, as the armor is incredibly well-made. However, upon closer inspection, the magic in the armor seems somehow incomplete. The customer who commissioned "_Layers of Compassion_" from the unknown smith was Akun Zaran, a halfling Wizard Slayer.
 
-![Power Crave 3](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/Icons/II_Layers_of_Compassion.png)
+![Layers of Compassion](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/Icons/II_Layers_of_Compassion.png)
 
 **Combat abilities:**
 - 25% resistance to fire, cold, electricity, poison, acid and magical damage
@@ -40,7 +40,7 @@ This enchanted katana is called "_Weave to Dust_". The weapon’s name comes fro
 
 ### Katana "*Power Crave*":
 
-The enchanted katana known as "_Power Crave_" is actually part of a set of Wizard Slayer gear.  Its name comes from its ability to increase in power with each successful hit, up to a maximum of +3. The power increase decreases over time or as power is consumed. As the power of the sword increases, its shape changes to reflect its strength. At first glance, the sword appears to be in poor condition. However, upon closer inspection, it becomes clear that this weapon is not a classic Kara-Tur katana. The magic of the sword comes from the three jewels on the hilt, which were forged in Calimshan by an unknown blacksmith. Further investigation reveals that the magic within the sword is somehow incomplete. The customer who commissioned "_Power Crave_" from the unknown smith, is himself known as Akun Zaran, a halfling Wizard Slayer.
+The enchanted katana known as "_Power Crave_" is actually part of a set of Wizard Slayer gear.  Its name comes from its ability to increase in power with each successful hit, up to a maximum of +3. The power increase decreases over time or as power is consumed. As the power of the sword increases, its shape changes to reflect its strength. At first glance, "_Power Crave_" appears to be in very poor condition, and indeed the weapon, due to its very unusual hilt, is uncomfortable to hold. However, upon closer inspection, it becomes clear that this weapon is not a classic Kara-Tur katana. The magic of the sword comes from the three jewels on the hilt, which were forged in Calimshan by an unknown blacksmith. Further investigation reveals that the magic within the sword is somehow incomplete. The customer who commissioned "_Power Crave_" from the unknown smith, is himself known as Akun Zaran, a halfling Wizard Slayer.
 
 ![Power Crave 0](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/Icons/II_Power_Crave.png)
 ![Power Crave 1](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/Icons/II_Power_Crave%2B1.png)
@@ -65,7 +65,7 @@ state
 
 **Restrictions:**
 
-- Recommended as a main hand weapon
+- Main hand only
 - Character needs level 4 to equip „_Power Crave_“
 - Can only be equipped by Wizard Slayer
 
@@ -121,7 +121,7 @@ Alle Gegenstände sind ausrüstbar, nachdem der Benutzer Level 4 erreicht hat.
 
 Diese verzauberte Plattenrüstung trägt den Namen „_Mitgefühl_“. Sie ist Teil einer Magiertöter-Ausrüstung. Ihren Namen verdankt sie ihrer Fähigkeit, verschiedene Arten von magischem Schaden zu absorbieren. Obwohl die glänzend goldenen Ästhetik der Rüstung keine Zauber mit sich bringt, pulsiert im Gegensatz das hell leuchtend grüne Juwel, in der Mitte der Plattenrüstung, mit Magie. Sie wurde in Calimshan von einem unbekannten Schmied hergestellt. Außerdem scheint die Person, die „_Mitgefühl_“ erschaffen hat, ein Meister(in) des arkanen Schmiedens zu sein. Bei näherer Betrachtung wirkt die Magie dieser Plattenrüstung irgendwie unvollständig. Der Kunde, der „_Mitgefühl_“ bei dem unbekannten Schmied in Auftrag gab, ist selbst als Akun Zaran bekannt, ein Halbling-Magiertöter.
 
-![Power Crave 3](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/Icons/II_Layers_of_Compassion.png)
+![Mitgefühl](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/Icons/II_Layers_of_Compassion.png)
 
 **Rüstungsfähigkeiten:**
 
@@ -149,7 +149,7 @@ Dieses verzauberte Katana heißt „_Magie zu Staub_“. Sein Name kommt von sei
 
 ### Katana "*Machtsucher*":
 
-Dieses verzauberte Katana heißt „_Machtsucher_“. Es ist Teil einer Magiertöter-Ausrüstung. Seinen Namen verdankt es seiner Fähigkeit, die eigene Kraft mit jedem erfolgreichen Treffer zu steigern. Die Magie der Klinge erhöht sich maximal auf +3 und nimmt mit der Zeit und mit jedem Angriff ab. Dabei wird die Stärke des Schwertes durch seine Form sichtbar. Auf den ersten Blick wirkt „_Machtsucher_“ in einem sehr schlechten Zustand, doch bei näherer Betrachtung wird klar, dass es sich bei dieser Kriegswaffe mit drei Juwelen am Griff nicht um ein klassisches Kara-Tur-Katana handelt und dass die Magie tatsächlich von den Juwelen herrührt. Es wurde in Calimshan von einem unbekannten Schmied hergestellt. Weitere Untersuchungen zeigen, dass die Magie in diesem Gegenstand irgendwie unvollständig wirkt. Der Kunde, der „Machtsucher“ bei dem unbekannten Schmied in Auftrag gab, ist selbst als Akun Zaran bekannt, ein Halbling-Magiertöter.
+Dieses verzauberte Katana heißt „_Machtsucher_“. Es ist Teil einer Magiertöter-Ausrüstung. Seinen Namen verdankt es seiner Fähigkeit, die eigene Kraft mit jedem erfolgreichen Treffer zu steigern. Die Magie der Klinge erhöht sich maximal auf +3 und nimmt mit der Zeit und mit jedem Angriff ab. Dabei wird die Stärke des Schwertes durch seine Form sichtbar. Auf den ersten Blick wirkt „_Machtsucher_“ in einem sehr schlechten Zustand, und tatsächlich liegt die Waffe, aufgrund seines sehr ungewöhnlchen Griffs, unbequem in der Hand. Doch bei näherer Betrachtung wird klar, dass es sich bei dieser Kriegswaffe mit drei Juwelen am Griff nicht um ein klassisches Kara-Tur-Katana handelt und dass die Magie tatsächlich von den Juwelen herrührt. Es wurde in Calimshan von einem unbekannten Schmied hergestellt. Weitere Untersuchungen zeigen, dass die Magie in diesem Gegenstand irgendwie unvollständig wirkt. Der Kunde, der „_Machtsucher_“ bei dem unbekannten Schmied in Auftrag gab, ist selbst als Akun Zaran bekannt, ein Halbling-Magiertöter.
 
 ![Power Crave 0](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/Icons/II_Power_Crave.png)
 ![Power Crave 1](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/Icons/II_Power_Crave%2B1.png)
@@ -158,7 +158,7 @@ Dieses verzauberte Katana heißt „_Machtsucher_“. Es ist Teil einer Magiert�
 
 **Waffenfähigkeiten:**
 
-- Als Haupthandwaffe empfohlen
+- Nur als Haupthandwaffe verwendbar
 - Erhöht die Trefferchance der Nebenhand, als ob sie mit der Haupthand ausgerüstet wäre, sobald die Waffe magisch aufgeladen ist
 - Erhöht seine magische Stufe mit jedem Treffer um +1, bis zu einem Maximum von +3
 - +1 gibt dem Träger eine Runde lang eine Trefferchance, die Waffe auf +2 zu erhöhen
